@@ -40,13 +40,13 @@ const Title = styled.button<{ href?: string }>`
   font-size: 14px;
   font-weight: 500;
   line-height: 24px;
-  color: ${colors.textMuted};
+  color: ${colors.navItem};
 
   svg {
     width: 16px;
     height: 16px;
     stroke-width: 2.25;
-    color: ${colors.text};
+    color: ${colors.navItem};
   }
 `
 

@@ -69,7 +69,7 @@ const MenuItem = styled.button<{ href?: string }>`
   font-weight: 500;
   line-height: 24px;
   text-align: left;
-  color: ${colors.text};
+  color: ${colors.navItem};
 
   svg {
     width: 20px;

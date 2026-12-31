@@ -1,6 +1,7 @@
 export const colors = {
   text: '#04081b',
   textMuted: '#4e5e6c',
+  navItem: '#03192d',
   hoverBg: '#f4f5f6',
   badge: '#d5ea48',
   divider: 'rgba(4, 8, 27, 0.08)',
