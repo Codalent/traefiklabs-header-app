@@ -186,13 +186,6 @@ export const solutionGroups: LinkGroup<MenuLink>[] = [
         description: 'Validated Module in a Compliant Application Out-of-the-Box',
         badge: 'New!',
       },
-      {
-        title: 'The Triple Gate Pattern',
-        url: 'https://traefik.io/solutions/agentic-ai-governance',
-        icon: <TripleGateIcon />,
-        description: 'Govern AI, MCP, and API traffic under one control plane.',
-        badge: 'New!',
-      },
     ],
   },
   {
@@ -209,6 +202,13 @@ export const solutionGroups: LinkGroup<MenuLink>[] = [
         url: 'https://traefik.io/solutions/mcp-gateway/',
         icon: <McpGatewayIcon />,
         description: 'Secure Agent-to-Tool Access. No Slowdowns.',
+      },
+      {
+        title: 'The Triple Gate Pattern',
+        url: 'https://traefik.io/solutions/ai-governance',
+        icon: <TripleGateIcon />,
+        description: 'Govern AI, MCP, and API traffic under one control plane.',
+        badge: 'New!',
       },
       {
         title: 'Verifiable Agent Evidence',
